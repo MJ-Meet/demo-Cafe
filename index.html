@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Urban Spoon — Modern Restaurant &amp; Café</title>
+  <meta name="description" content="The Urban Spoon is a modern restaurant and café concept showcasing thoughtfully crafted dishes, warm hospitality, and contemporary dining. Portfolio demonstration website.">
+  <meta name="theme-color" content="#F8F5EF">
+
+  <!-- Open Graph Metadata (Portfolio Demo) -->
+  <meta property="og:title" content="The Urban Spoon — Modern Restaurant &amp; Café">
+  <meta property="og:description" content="Good Food. Great Moments. Discover thoughtfully crafted dishes, fresh ingredients, and warm dining at The Urban Spoon.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-dining.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Sample Restaurant Structured Data (Demo Portfolio Concept — Not an Active Business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "The Urban Spoon (Sample Portfolio Concept)",
+    "description": "A demonstration restaurant and café website showcasing seasonal modern dining and warm hospitality.",
+    "servesCuisine": ["Contemporary", "Italian", "Indian Fusion", "Cafe"],
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14, Maple Courtyard, Off Sindhu Bhavan Road, Bodakdev (Sample Address)",
+      "addressLocality": "Ahmedabad",
+      "addressRegion": "Gujarat",
+      "postalCode": "380054",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "11:00",
+        "closes": "22:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "23:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Keyboard Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- A. Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Announcement">
+    <div class="container announcement-bar__inner">
+      <p class="announcement-bar__text">A fresh dining experience awaits you.</p>
+      <a href="#menu" class="announcement-bar__link">
+        <span>Explore our menu</span>
+        <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- B. Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a href="#home" class="brand" aria-label="The Urban Spoon — Back to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16.25" stroke="currentColor" stroke-width="1.25" stroke-opacity="0.55"/>
+            <path d="M18 6.5C14.7 6.5 12.2 9.7 12.2 13.7C12.2 17 14.1 19.6 16.6 20.4V28.2C16.6 29 17.2 29.6 18 29.6C18.8 29.6 19.4 29 19.4 28.2V20.4C21.9 19.6 23.8 17 23.8 13.7C23.8 9.7 21.3 6.5 18 6.5Z" stroke="currentColor" stroke-width="1.5"/>
+            <ellipse cx="18" cy="13.2" rx="2.7" ry="3.8" fill="currentColor" opacity="0.34"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__wordmark">THE URBAN SPOON</span>
+          <span class="brand__sub">Kitchen &amp; Café</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-nav-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav-section="about">About</a></li>
+          <li><a href="#menu" class="nav-link" data-nav-section="menu">Menu</a></li>
+          <li><a href="#gallery" class="nav-link" data-nav-section="gallery">Gallery</a></li>
+          <li><a href="#contact" class="nav-link" data-nav-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#reservation" class="btn btn--primary btn--nav">Reserve a Table</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Animated Mobile Menu Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav class="mobile-nav__inner container" aria-label="Mobile navigation">
+        <ul class="mobile-nav__list">
+          <li><a href="#home" class="mobile-nav__link">Home</a></li>
+          <li><a href="#about" class="mobile-nav__link">About</a></li>
+          <li><a href="#menu" class="mobile-nav__link">Menu</a></li>
+          <li><a href="#chefs-special" class="mobile-nav__link">Chef's Special</a></li>
+          <li><a href="#gallery" class="mobile-nav__link">Gallery</a></li>
+          <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+        </ul>
+        <div class="mobile-nav__footer">
+          <a href="#reservation" class="btn btn--primary btn--full mobile-nav__cta">Reserve a Table</a>
+          <p class="mobile-nav__hours">Mon–Fri: 11:00 AM – 10:30 PM &middot; Sat–Sun: 10:00 AM – 11:00 PM</p>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- C. Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="assets/images/hero-dining.jpg"
+          alt="Warm candlelight table spread with handcrafted dishes at The Urban Spoon"
+          class="hero__image"
+          width="1376"
+          height="768"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__meta hero-animate" style="--delay: 0.08s;">
+          <span class="hero__dot" aria-hidden="true"></span>
+          <span>Modern Kitchen &amp; Café &middot; Ahmedabad</span>
+          <span class="hero__meta-sep" aria-hidden="true"></span>
+          <span>Open Daily from 11:00 AM</span>
+        </div>
+
+        <h1 class="hero__title hero-animate" id="hero-heading" style="--delay: 0.2s;">
+          Good Food.<br>
+          <em>Great Moments.</em>
+        </h1>
+
+        <p class="hero__subtitle hero-animate" style="--delay: 0.34s;">
+          Discover thoughtfully crafted dishes, fresh ingredients, and memorable moments at The Urban Spoon.
+        </p>
+
+        <div class="hero__actions hero-animate" style="--delay: 0.46s;">
+          <a href="#menu" class="btn btn--primary btn--lg">Explore Our Menu</a>
+          <a href="#reservation" class="btn btn--outline-light btn--lg">Reserve a Table</a>
+        </div>
+
+        <div class="hero__details hero-animate" style="--delay: 0.58s;">
+          <div class="hero__detail-item">
+            <span class="hero__detail-label">Weekdays</span>
+            <span class="hero__detail-value">11:00 AM – 10:30 PM</span>
+          </div>
+          <span class="hero__detail-divider" aria-hidden="true"></span>
+          <div class="hero__detail-item">
+            <span class="hero__detail-label">Weekends</span>
+            <span class="hero__detail-value">10:00 AM – 11:00 PM</span>
+          </div>
+          <span class="hero__detail-divider" aria-hidden="true"></span>
+          <div class="hero__detail-item">
+            <span class="hero__detail-label">Neighbourhood</span>
+            <span class="hero__detail-value">Bodakdev, Ahmedabad</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Editorial Featured Plate Callout -->
+      <a href="#chefs-special" class="hero__spotlight hero-animate" style="--delay: 0.68s;" aria-label="Discover Chef's Signature dish: Truffle & Wild Mushroom Risotto">
+        <div class="hero__spotlight-thumb">
+          <img
+            src="assets/images/featured-dish.jpg"
+            alt="Truffle and Wild Mushroom Risotto"
+            width="160"
+            height="120"
+          >
+        </div>
+        <div class="hero__spotlight-body">
+          <span class="hero__spotlight-eyebrow">Chef's Signature</span>
+          <span class="hero__spotlight-title">Truffle Mushroom Risotto</span>
+          <span class="hero__spotlight-meta">₹449 &middot; View Plate &rarr;</span>
+        </div>
+      </a>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll down to Our Story">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- D. Introduction / About Section -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <figure class="about__img-main">
+            <img
+              src="assets/images/about-interior.jpg"
+              alt="Sunlit dining room interior at The Urban Spoon with oak tables and warm terracotta accents"
+              loading="lazy"
+              width="896"
+              height="1200"
+            >
+          </figure>
+          <figure class="about__img-secondary">
+            <img
+              src="assets/images/about-plating.jpg"
+              alt="Chef delicately finishing a freshly plated dish with microgreens and herb oil"
+              loading="lazy"
+              width="896"
+              height="1200"
+            >
+          </figure>
+          <span class="about__stamp" aria-hidden="true">Kitchen &amp; Café &middot; Craft Daily</span>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">Our Story</span>
+          <h2 class="section-title" id="about-heading">More Than Just <em>a Meal.</em></h2>
+
+          <p class="about__lead">
+            At The Urban Spoon, we believe every meal should be an experience. From carefully selected ingredients to thoughtfully prepared dishes, we bring people together through food worth remembering.
+          </p>
+
+          <p class="about__body">
+            Designed as an all-day sanctuary for lingering lunches, artisan coffee afternoons, and unhurried candlelit dinners, our kitchen celebrates comfort refined through technique. Every sauce is simmered from scratch, every loaf is baked fresh, and every plate is served with quiet warmth.
+          </p>
+
+          <div class="about__highlights">
+            <div class="highlight-item">
+              <span class="highlight-item__value">Seasonal</span>
+              <span class="highlight-item__label">Locally sourced produce &amp; fresh herbs daily</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-item__value">From Scratch</span>
+              <span class="highlight-item__label">House sauces, sourdough &amp; small-batch desserts</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-item__value">All-Day</span>
+              <span class="highlight-item__label">Specialty café mornings to warm evening dining</span>
+            </div>
+          </div>
+
+          <div class="about__cta">
+            <a href="#menu" class="btn btn--dark">Explore Our Menu</a>
+            <a href="#gallery" class="btn btn--ghost">View the Space</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Why Choose Us Section -->
+    <section class="section section--tinted features" id="why-us" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">The Urban Spoon Philosophy</span>
+            <h2 class="section-title" id="features-heading">Crafted With Quiet <em>Intention.</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Honest cooking begins long before a plate reaches the table — in the ingredients we choose, the pace of our kitchen, and the spaces we shape.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card reveal" style="--stagger: 0;">
+            <div class="feature-card__top">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                </svg>
+              </span>
+              <span class="feature-card__num" aria-hidden="true">01</span>
+            </div>
+            <h3 class="feature-card__title">Fresh Ingredients</h3>
+            <p class="feature-card__desc">
+              We believe great food begins with ingredients chosen with care.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" style="--stagger: 1;">
+            <div class="feature-card__top">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/>
+                  <line x1="6" y1="17" x2="18" y2="17"/>
+                </svg>
+              </span>
+              <span class="feature-card__num" aria-hidden="true">02</span>
+            </div>
+            <h3 class="feature-card__title">Expert Chefs</h3>
+            <p class="feature-card__desc">
+              Our kitchen brings creativity, passion, and precision to every plate.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" style="--stagger: 2;">
+            <div class="feature-card__top">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+                  <path d="M19 3v4"/>
+                  <path d="M21 5h-4"/>
+                </svg>
+              </span>
+              <span class="feature-card__num" aria-hidden="true">03</span>
+            </div>
+            <h3 class="feature-card__title">Memorable Atmosphere</h3>
+            <p class="feature-card__desc">
+              A welcoming space designed for conversations and unforgettable moments.
+            </p>
+          </article>
+
+          <article class="feature-card reveal" style="--stagger: 3;">
+            <div class="feature-card__top">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
+              <span class="feature-card__num" aria-hidden="true">04</span>
+            </div>
+            <h3 class="feature-card__title">Made With Passion</h3>
+            <p class="feature-card__desc">
+              Every dish is prepared with attention to detail and a love for good food.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Menu Section -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Curated Menu</span>
+          <h2 class="section-title" id="menu-heading">A Taste Worth <em>Exploring</em></h2>
+          <p class="section-subtitle">
+            Discover our selection of carefully prepared favourites.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="menu-controls reveal">
+          <div class="menu-filters" role="tablist" aria-label="Menu categories">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="filter-btn__count">12</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="starters">
+              Starters <span class="filter-btn__count">3</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="main-course">
+              Main Course <span class="filter-btn__count">5</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="desserts">
+              Desserts <span class="filter-btn__count">2</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="drinks">
+              Drinks <span class="filter-btn__count">2</span>
+            </button>
+          </div>
+          <p class="menu-status" id="menu-status" aria-live="polite">Showing all 12 dishes</p>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- STARTERS -->
+          <article
+            class="menu-card reveal"
+            data-category="starters"
+            data-dish-name="Crispy Garlic Bread"
+            data-dish-category="Starters"
+            data-dish-price="₹189"
+            data-dish-dietary="Vegetarian · Contains Dairy &amp; Gluten"
+            data-dish-notes="Baked to order on slow-fermented house sourdough with roasted garlic confit butter."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-garlic-bread.jpg"
+                alt="Crispy Garlic Bread toasted with roasted garlic herb butter and melted cheese"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Starters</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Crispy Garlic Bread</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹189</span>
+              </div>
+              <p class="menu-card__desc">
+                Oven-toasted artisan sourdough brushed with roasted garlic herb butter and golden melted mozzarella.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="starters"
+            data-dish-name="Classic Tomato Bruschetta"
+            data-dish-category="Starters"
+            data-dish-price="₹229"
+            data-dish-dietary="Vegetarian · Contains Gluten"
+            data-dish-notes="Vine-ripened heirloom tomatoes tossed just before service with cold-pressed olive oil."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-bruschetta.jpg"
+                alt="Classic Tomato Bruschetta topped with heirloom tomatoes, fresh basil, and balsamic glaze"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Starters</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Classic Tomato Bruschetta</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹229</span>
+              </div>
+              <p class="menu-card__desc">
+                Char-grilled country bread crowned with ripe diced heirloom tomatoes, sweet basil, and aged balsamic drizzle.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="starters"
+            data-dish-name="Creamy Mushroom Soup"
+            data-dish-category="Starters"
+            data-dish-price="₹199"
+            data-dish-dietary="Vegetarian · Contains Dairy &amp; Gluten (Crostini)"
+            data-dish-notes="Simmered slowly with button and cremini mushrooms, thyme, and house vegetable stock."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-mushroom-soup.jpg"
+                alt="Creamy Mushroom Soup garnished with thyme and served with crisp crostini"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Starters</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Creamy Mushroom Soup</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹199</span>
+              </div>
+              <p class="menu-card__desc">
+                Velvety slow-simmered wild mushroom velouté finished with fresh thyme, cream swirl, and crisp crostini.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- MAIN COURSE -->
+          <article
+            class="menu-card reveal"
+            data-category="main-course"
+            data-dish-name="Signature Alfredo Pasta"
+            data-dish-category="Main Course"
+            data-dish-price="₹349"
+            data-dish-badge="Bestseller"
+            data-dish-dietary="Vegetarian · Contains Dairy &amp; Gluten"
+            data-dish-notes="Finished to order with aged parmesan emulsion and freshly cracked Tellicherry black pepper."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-alfredo-pasta.jpg"
+                alt="Signature Alfredo Pasta twirled in creamy parmesan sauce with herbs"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Main Course</span>
+                </span>
+                <span class="menu-card__tag menu-card__tag--accent">Bestseller</span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Signature Alfredo Pasta</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹349</span>
+              </div>
+              <p class="menu-card__desc">
+                Silky ribbon fettuccine folded into rich slow-whisked parmesan cream sauce with cracked black pepper and parsley.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="main-course"
+            data-dish-name="Spicy Paneer Sizzler"
+            data-dish-category="Main Course"
+            data-dish-price="₹399"
+            data-dish-badge="Chef's Special"
+            data-dish-dietary="Vegetarian · Contains Dairy · Medium-High Spice"
+            data-dish-notes="Served smoking hot on seasoned cast iron with butter-herbed rice and baby potatoes."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-paneer-sizzler.jpg"
+                alt="Spicy Paneer Sizzler served smoking hot on a cast-iron platter with herbed rice"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Main Course</span>
+                </span>
+                <span class="menu-card__tag menu-card__tag--dark">Chef's Special</span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Spicy Paneer Sizzler</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹399</span>
+              </div>
+              <p class="menu-card__desc">
+                Char-seared spiced cottage cheese, blistered peppers, herbed rice, and smoky house peppercorn gravy on hot iron.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="main-course"
+            data-dish-name="Classic Margherita Pizza"
+            data-dish-category="Main Course"
+            data-dish-price="₹329"
+            data-dish-badge="Bestseller"
+            data-dish-dietary="Vegetarian · Contains Dairy &amp; Gluten"
+            data-dish-notes="24-hour cold-fermented dough baked at high stone heat for an airy, blistered crust."
+          >
+            <div class="menu-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1627626775846-122b778965ae?auto=format&fit=crop&w=960&q=82"
+                alt="Classic Margherita Pizza served on a rustic wooden table with melted mozzarella and sweet basil"
+                loading="lazy"
+                width="960"
+                height="720"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Main Course</span>
+                </span>
+                <span class="menu-card__tag menu-card__tag--accent">Bestseller</span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Classic Margherita Pizza</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹329</span>
+              </div>
+              <p class="menu-card__desc">
+                Hand-stretched stone-baked crust layered with crushed vine tomatoes, fresh mozzarella, sweet basil, and olive oil.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="main-course"
+            data-dish-name="Urban Special Burger"
+            data-dish-category="Main Course"
+            data-dish-price="₹299"
+            data-dish-dietary="Vegetarian · Contains Dairy &amp; Gluten"
+            data-dish-notes="House spiced bean-and-herb patty inside butter-toasted brioche with roasted garlic aioli."
+          >
+            <div class="menu-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1605210014512-0b56f31359ce?auto=format&fit=crop&w=960&q=82"
+                alt="Urban Special Burger in toasted brioche bun with melted cheddar on dark slate"
+                loading="lazy"
+                width="960"
+                height="720"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Main Course</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Urban Special Burger</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹299</span>
+              </div>
+              <p class="menu-card__desc">
+                Warm brioche stacked with our spiced veggie-herb patty, aged cheddar, crisp greens, and roasted garlic aioli.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="main-course"
+            data-dish-name="Grilled Vegetable Platter"
+            data-dish-category="Main Course"
+            data-dish-price="₹379"
+            data-dish-dietary="Vegetarian · Gluten-Free · Light &amp; Wholesome"
+            data-dish-notes="Char-grilled over open flame and dressed while warm with rosemary olive oil and sea salt."
+          >
+            <div class="menu-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1770119027724-cc85afb2cae5?auto=format&fit=crop&w=960&q=82"
+                alt="Grilled Vegetable Platter with char-grilled zucchini, sweet peppers, and herbs"
+                loading="lazy"
+                width="960"
+                height="720"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Main Course</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Grilled Vegetable Platter</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹379</span>
+              </div>
+              <p class="menu-card__desc">
+                Flame-charred zucchini, sweet peppers, roasted tomatoes, and seasonal produce glazed with rosemary herb oil.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- DESSERTS -->
+          <article
+            class="menu-card reveal"
+            data-category="desserts"
+            data-dish-name="Chocolate Lava Cake"
+            data-dish-category="Desserts"
+            data-dish-price="₹219"
+            data-dish-badge="Bestseller"
+            data-dish-dietary="Vegetarian (Eggless) · Contains Dairy &amp; Gluten"
+            data-dish-notes="Baked fresh to order (allow 10 minutes) and plated with Madagascar vanilla bean gelato."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-lava-cake.jpg"
+                alt="Warm Chocolate Lava Cake with molten dark chocolate center and vanilla ice cream"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Desserts</span>
+                </span>
+                <span class="menu-card__tag menu-card__tag--accent">Bestseller</span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Chocolate Lava Cake</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹219</span>
+              </div>
+              <p class="menu-card__desc">
+                Warm single-origin dark chocolate fondant with a flowing molten core, paired with chilled vanilla bean gelato.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="desserts"
+            data-dish-name="Classic Cheesecake"
+            data-dish-category="Desserts"
+            data-dish-price="₹249"
+            data-dish-dietary="Vegetarian (Eggless) · Contains Dairy &amp; Gluten"
+            data-dish-notes="Small-batch baked cheesecake finished with house-simmered berry compote and fresh mint."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-cheesecake.jpg"
+                alt="Classic Baked Cheesecake slice topped with ruby berry compote and mint"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian dish"></span>
+                  <span class="menu-card__category">Desserts</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Classic Cheesecake</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹249</span>
+              </div>
+              <p class="menu-card__desc">
+                Silky slow-baked cream cheesecake on a toasted biscuit crust, finished with tart seasonal berry compote.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- DRINKS -->
+          <article
+            class="menu-card reveal"
+            data-category="drinks"
+            data-dish-name="Fresh Mint Lemonade"
+            data-dish-category="Drinks"
+            data-dish-price="₹129"
+            data-dish-dietary="Vegetarian · Vegan &amp; Gluten-Free · Zero Alcohol"
+            data-dish-notes="Pressed fresh per glass with garden mint leaves, natural cane syrup, and sparkling water."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-mint-lemonade.jpg"
+                alt="Fresh Mint Lemonade in a chilled tall glass with lemon wheels and garden mint"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian drink"></span>
+                  <span class="menu-card__category">Drinks</span>
+                </span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Fresh Mint Lemonade</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹129</span>
+              </div>
+              <p class="menu-card__desc">
+                Hand-pressed lemon juice muddled with garden mint leaves, cane syrup, and sparkling chilled soda over crushed ice.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="menu-card reveal"
+            data-category="drinks"
+            data-dish-name="Cold Coffee"
+            data-dish-category="Drinks"
+            data-dish-price="₹159"
+            data-dish-badge="Bestseller"
+            data-dish-dietary="Vegetarian · Contains Dairy"
+            data-dish-notes="Pulled from 100% single-estate Arabica espresso beans and finished with fine cocoa dust."
+          >
+            <div class="menu-card__media">
+              <img
+                src="assets/images/menu-cold-coffee.jpg"
+                alt="Artisanal Cold Coffee with velvety espresso froth and cocoa dusting"
+                loading="lazy"
+                width="960"
+                height="716"
+              >
+            </div>
+            <div class="menu-card__body">
+              <div class="menu-card__meta">
+                <span class="menu-card__cat-group">
+                  <span class="veg-mark" title="Vegetarian" aria-label="Vegetarian drink"></span>
+                  <span class="menu-card__category">Drinks</span>
+                </span>
+                <span class="menu-card__tag menu-card__tag--accent">Bestseller</span>
+              </div>
+              <div class="menu-card__header">
+                <h3 class="menu-card__title">Cold Coffee</h3>
+                <span class="menu-card__leader" aria-hidden="true"></span>
+                <span class="menu-card__price">₹159</span>
+              </div>
+              <p class="menu-card__desc">
+                Double-shot house espresso blended chilled with creamy milk, light froth, and a delicate cocoa dusting.
+              </p>
+              <button type="button" class="menu-card__action" data-quick-view>
+                <span>Quick View</span>
+                <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Chef's Special / Featured Dish -->
+    <section class="section featured-dish" id="chefs-special" aria-labelledby="featured-heading">
+      <div class="container featured-dish__grid">
+        <div class="featured-dish__media reveal">
+          <div class="featured-dish__frame">
+            <img
+              src="assets/images/featured-dish.jpg"
+              alt="Truffle and Wild Mushroom Risotto served in a hand-thrown stoneware bowl"
+              loading="lazy"
+              width="960"
+              height="716"
+            >
+          </div>
+          <div class="featured-dish__caption">
+            <span>Prepared fresh to order</span>
+            <span>&middot;</span>
+            <span>Evening Signature</span>
+          </div>
+        </div>
+
+        <div class="featured-dish__content reveal">
+          <span class="badge-pill">Chef's Signature</span>
+          <h2 class="section-title section-title--light" id="featured-heading">
+            Made to Be <em>Remembered.</em>
+          </h2>
+          <p class="featured-dish__intro">
+            Meet one of our signature creations, prepared with carefully selected ingredients and a little extra love.
+          </p>
+
+          <div class="featured-dish__card">
+            <div class="featured-dish__dish-head">
+              <h3 class="featured-dish__dish-name">Truffle &amp; Wild Mushroom Risotto</h3>
+              <span class="featured-dish__dish-price">₹449</span>
+            </div>
+            <p class="featured-dish__dish-desc">
+              Slow-simmered Arborio rice gently folded with golden pan-seared porcini and cremini mushrooms, shaved 24-month aged parmesan, fragrant lemon thyme, and a finishing drizzle of aromatic white truffle oil.
+            </p>
+            <ul class="featured-dish__notes" aria-label="Dish highlights">
+              <li>Vegetarian</li>
+              <li>Slow-Simmered Stock</li>
+              <li>Truffle Finish</li>
+            </ul>
+          </div>
+
+          <div class="featured-dish__actions">
+            <a href="#menu" class="btn btn--primary btn--lg">Explore Our Menu</a>
+            <a href="#reservation" class="btn btn--outline-light">Reserve for Dinner</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Special Offers Section -->
+    <section class="section section--tinted offers" id="offers" aria-labelledby="offers-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Sample Promotional Content</span>
+            <h2 class="section-title" id="offers-heading">Curated Dining <em>Experiences</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Illustrative seasonal dining sets presented as sample promotional content for demonstration purposes.
+          </p>
+        </div>
+
+        <div class="offers__grid">
+          <article class="offer-card reveal" style="--stagger: 0;">
+            <div class="offer-card__meta">
+              <span class="offer-card__edition">Edition I &middot; Sample Offer</span>
+              <span class="offer-card__price">₹499 <small>/ guest</small></span>
+            </div>
+            <h3 class="offer-card__title">Weekday Lunch Special</h3>
+            <p class="offer-card__desc">
+              A refreshing midday pause crafted for work lunches and unhurried catch-ups.
+            </p>
+            <ul class="offer-card__details">
+              <li>Choice of any Starter from our kitchen</li>
+              <li>One Signature Main Course dish</li>
+              <li>Fresh Mint Lemonade or Artisanal Cold Coffee</li>
+              <li>Monday – Friday, 12:00 PM – 3:30 PM (Sample schedule)</li>
+            </ul>
+            <a href="#reservation" class="btn btn--outline-dark offer-card__cta" data-offer-interest="Weekday Lunch Special">
+              Inquire &amp; Reserve
+            </a>
+          </article>
+
+          <article class="offer-card offer-card--featured reveal" style="--stagger: 1;">
+            <div class="offer-card__meta">
+              <span class="offer-card__edition">Edition II &middot; Sample Offer</span>
+              <span class="offer-card__price">₹1,299 <small>/ for two</small></span>
+            </div>
+            <h3 class="offer-card__title">Date Night Dining</h3>
+            <p class="offer-card__desc">
+              An intimate three-course candlelit pairing curated to be savoured slowly together.
+            </p>
+            <ul class="offer-card__details">
+              <li>Two Starters of your choice</li>
+              <li>Two Signature Main Courses</li>
+              <li>Shared warm Chocolate Lava Cake for two</li>
+              <li>Two handcrafted beverages included</li>
+            </ul>
+            <a href="#reservation" class="btn btn--primary offer-card__cta" data-offer-interest="Date Night Dining">
+              Plan Your Evening
+            </a>
+          </article>
+
+          <article class="offer-card reveal" style="--stagger: 2;">
+            <div class="offer-card__meta">
+              <span class="offer-card__edition">Edition III &middot; Sample Offer</span>
+              <span class="offer-card__price">₹2,199 <small>/ table of 4</small></span>
+            </div>
+            <h3 class="offer-card__title">Family Feast</h3>
+            <p class="offer-card__desc">
+              Generous table-sharing plates designed for weekend gatherings and celebrations.
+            </p>
+            <ul class="offer-card__details">
+              <li>Two Starters plus a Classic Margherita Pizza</li>
+              <li>Three Main Courses for the table</li>
+              <li>Two Desserts &amp; four chilled craft drinks</li>
+              <li>Ideal for groups of four (Sample concept)</li>
+            </ul>
+            <a href="#reservation" class="btn btn--outline-dark offer-card__cta" data-offer-interest="Family Feast">
+              Reserve Family Table
+            </a>
+          </article>
+        </div>
+
+        <p class="demo-note reveal">
+          <strong>Portfolio Notice:</strong> The promotional dining packages shown above are sample concepts created for layout demonstration and do not represent live commercial offers.
+        </p>
+      </div>
+    </section>
+
+    <!-- I. Gallery Section -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Atmosphere &amp; Craft</span>
+            <h2 class="section-title" id="gallery-heading">A Glimpse of <em>Our World</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Warm evening interiors, open-kitchen moments, handcrafted desserts, and slow-poured café rituals. Select any photograph to view closer.
+          </p>
+        </div>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item gallery__item--wide reveal">
+            <button
+              type="button"
+              class="gallery__trigger"
+              data-lightbox-src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1400&q=85"
+              data-lightbox-caption="Warm timber tables and sunlit glass inside The Urban Spoon dining room."
+              data-lightbox-alt="Warm timber dining tables, wooden bar counter, and glass windows inside a contemporary café-restaurant"
+              aria-label="Inspect photograph: Warm timber tables and sunlit glass inside The Urban Spoon dining room"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=82"
+                alt="Warm timber dining tables, wooden bar counter, and glass windows inside a contemporary café-restaurant"
+                loading="lazy"
+                width="1100"
+                height="733"
+              >
+              <span class="gallery__overlay">
+                <span class="gallery__label">
+                  <span class="gallery__num">Fig. 01</span>
+                  <span class="gallery__caption">Timber &amp; Daylight Dining Room</span>
+                </span>
+                <span class="gallery__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery__item gallery__item--tall reveal">
+            <button
+              type="button"
+              class="gallery__trigger"
+              data-lightbox-src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=85"
+              data-lightbox-caption="Precision and warmth at the open kitchen pass."
+              data-lightbox-alt="Chef carefully preparing and finishing a dish under warm copper pass lamps"
+              aria-label="Inspect photograph: Precision and warmth at the open kitchen pass"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=82"
+                alt="Chef carefully preparing and finishing a dish under warm copper pass lamps"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <span class="gallery__overlay">
+                <span class="gallery__label">
+                  <span class="gallery__num">Fig. 02</span>
+                  <span class="gallery__caption">At the Kitchen Pass</span>
+                </span>
+                <span class="gallery__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery__item reveal">
+            <button
+              type="button"
+              class="gallery__trigger"
+              data-lightbox-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85"
+              data-lightbox-caption="Thoughtfully plated dishes and unhurried conversation around the table."
+              data-lightbox-alt="Fine restaurant dining table setting with beautifully plated gourmet dishes"
+              aria-label="Inspect photograph: Thoughtfully plated dishes around the dining table"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=82"
+                alt="Fine restaurant dining table setting with beautifully plated gourmet dishes"
+                loading="lazy"
+                width="900"
+                height="600"
+              >
+              <span class="gallery__overlay">
+                <span class="gallery__label">
+                  <span class="gallery__num">Fig. 03</span>
+                  <span class="gallery__caption">Shared Table Moments</span>
+                </span>
+                <span class="gallery__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery__item reveal">
+            <button
+              type="button"
+              class="gallery__trigger"
+              data-lightbox-src="https://images.unsplash.com/photo-1609951651556-5334e2706168?auto=format&fit=crop&w=1200&q=85"
+              data-lightbox-caption="Botanical citrus mocktails garnished with fresh rosemary at our café bar."
+              data-lightbox-alt="Refreshing citrus craft drink garnished with fresh rosemary and ice"
+              aria-label="Inspect photograph: Botanical citrus mocktails at the bar"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1609951651556-5334e2706168?auto=format&fit=crop&w=800&q=82"
+                alt="Refreshing citrus craft drink garnished with fresh rosemary and ice"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <span class="gallery__overlay">
+                <span class="gallery__label">
+                  <span class="gallery__num">Fig. 04</span>
+                  <span class="gallery__caption">Botanical Craft Drinks</span>
+                </span>
+                <span class="gallery__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery__item gallery__item--tall reveal">
+            <button
+              type="button"
+              class="gallery__trigger"
+              data-lightbox-src="https://images.unsplash.com/photo-1620980776848-84ac10194945?auto=format&fit=crop&w=1200&q=85"
+              data-lightbox-caption="Small-batch seasonal berry tarts baked fresh from our pastry counter."
+              data-lightbox-alt="Artisanal berry cream tarts served on a warm oak board"
+              aria-label="Inspect photograph: Artisanal seasonal patisserie desserts"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1620980776848-84ac10194945?auto=format&fit=crop&w=800&q=82"
+                alt="Artisanal berry cream tarts served on a warm oak board"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <span class="gallery__overlay">
+                <span class="gallery__label">
+                  <span class="gallery__num">Fig. 05</span>
+                  <span class="gallery__caption">Pastry &amp; Desserts</span>
+                </span>
+                <span class="gallery__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery__item gallery__item--wide reveal">
+            <button
+              type="button"
+              class="gallery__trigger"
+              data-lightbox-src="https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=1400&q=85"
+              data-lightbox-caption="Velvety microfoam poured into handcrafted stoneware at the espresso bar."
+              data-lightbox-alt="Barista pouring latte art microfoam into a ceramic coffee cup"
+              aria-label="Inspect photograph: Specialty espresso pour at the café bar"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=1100&q=82"
+                alt="Barista pouring latte art microfoam into a ceramic coffee cup"
+                loading="lazy"
+                width="1100"
+                height="733"
+              >
+              <span class="gallery__overlay">
+                <span class="gallery__label">
+                  <span class="gallery__num">Fig. 06</span>
+                  <span class="gallery__caption">Specialty Espresso Bar</span>
+                </span>
+                <span class="gallery__zoom" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/>
+                  </svg>
+                </span>
+              </span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- J. Testimonials Section -->
+    <section class="section section--tinted testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Sample Guest Impressions</span>
+          <h2 class="section-title" id="testimonials-heading">Good Food. <em>Happy People.</em></h2>
+          <p class="section-subtitle">
+            Illustrative sample testimonials created for portfolio display — not verified customer reviews.
+          </p>
+        </div>
+
+        <div class="testimonials__grid">
+          <article class="testimonial-card reveal" style="--stagger: 0;">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars (sample rating)">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              “The Signature Alfredo Pasta and warm garlic bread felt genuinely handcrafted. Add the quiet lighting and thoughtful pacing, and it easily became our favourite evening spot.”
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">AM</span>
+              <div>
+                <cite class="testimonial-card__name">Aarav Mehta</cite>
+                <span class="testimonial-card__tag">Sample Demo Review</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal" style="--stagger: 1;">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars (sample rating)">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              “Everything from the Creamy Mushroom Soup to the Chocolate Lava Cake arrived with wonderful balance and care. The warm sunlit interior makes lunch feel like a mini getaway.”
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">PN</span>
+              <div>
+                <cite class="testimonial-card__name">Priya Nair</cite>
+                <span class="testimonial-card__tag">Sample Demo Review</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card reveal" style="--stagger: 2;">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars (sample rating)">
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.5l2.57 5.21 5.75.84-4.16 4.05.98 5.73L10 14.62l-5.14 2.71.98-5.73L1.68 7.55l5.75-.84L10 1.5z"/></svg>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              “We ordered the Spicy Paneer Sizzler and Cold Coffee for a weekend celebration. Crisp flavours, attentive service, and an effortlessly stylish atmosphere.”
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">RD</span>
+              <div>
+                <cite class="testimonial-card__name">Rohan Deshmukh</cite>
+                <span class="testimonial-card__tag">Sample Demo Review</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- K. Reservation Section -->
+    <section class="section reservation" id="reservation" aria-labelledby="reservation-heading">
+      <div class="container reservation__grid">
+        <div class="reservation__info reveal">
+          <span class="eyebrow">Reservations</span>
+          <h2 class="section-title" id="reservation-heading">Your Table Is <em>Waiting.</em></h2>
+          <p class="reservation__lead">
+            Planning a special evening or simply craving something delicious? We'd love to welcome you.
+          </p>
+
+          <div class="reservation__notes">
+            <div class="info-row">
+              <span class="info-row__label">Dining Hours</span>
+              <p class="info-row__text">Monday – Friday: 11:00 AM – 10:30 PM<br>Saturday – Sunday: 10:00 AM – 11:00 PM</p>
+            </div>
+            <div class="info-row">
+              <span class="info-row__label">Group Gatherings</span>
+              <p class="info-row__text">Hosting a table of 8 or more? Share your preferences in the special requests field below.</p>
+            </div>
+          </div>
+
+          <div class="demo-callout" role="note">
+            <span class="demo-callout__title">Frontend Demo Form</span>
+            <p class="demo-callout__text">
+              This reservation form is a client-side demonstration. Submitting it validates your entries and previews confirmation feedback locally — no data is sent to a real restaurant or live booking system.
+            </p>
+          </div>
+        </div>
+
+        <div class="reservation__form-wrap reveal">
+          <div class="reservation-form__head">
+            <h3 class="reservation-form__title">Table Inquiry</h3>
+            <span class="reservation-form__note">Instant local validation preview</span>
+          </div>
+          <form class="reservation-form" id="reservation-form" novalidate>
+            <div class="form-row form-row--two">
+              <div class="form-field">
+                <label for="res-name" class="form-label">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="res-name"
+                  name="fullName"
+                  class="form-input"
+                  placeholder="e.g., Ananya Sharma"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  aria-describedby="res-name-error"
+                >
+                <span class="form-error" id="res-name-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-email" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="res-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="res-email-error"
+                >
+                <span class="form-error" id="res-email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--two">
+              <div class="form-field">
+                <label for="res-phone" class="form-label">Phone Number (India) <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="res-phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="+91 98765 43210"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  required
+                  aria-describedby="res-phone-hint res-phone-error"
+                >
+                <span class="form-hint" id="res-phone-hint">10-digit Indian mobile number (optional +91)</span>
+                <span class="form-error" id="res-phone-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-guests" class="form-label">Number of Guests <span aria-hidden="true">*</span></label>
+                <select
+                  id="res-guests"
+                  name="guests"
+                  class="form-input form-select"
+                  required
+                  aria-describedby="res-guests-error"
+                >
+                  <option value="">Select party size</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                  <option value="8+">8+ Guests (Group Table)</option>
+                </select>
+                <span class="form-error" id="res-guests-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--two">
+              <div class="form-field">
+                <label for="res-date" class="form-label">Preferred Date <span aria-hidden="true">*</span></label>
+                <input
+                  type="date"
+                  id="res-date"
+                  name="date"
+                  class="form-input"
+                  required
+                  aria-describedby="res-date-error"
+                >
+                <span class="form-error" id="res-date-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="res-time" class="form-label">Preferred Time <span aria-hidden="true">*</span></label>
+                <select
+                  id="res-time"
+                  name="time"
+                  class="form-input form-select"
+                  required
+                  aria-describedby="res-time-error"
+                >
+                  <option value="">Select seating time</option>
+                  <option value="11:30 AM">11:30 AM</option>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="01:30 PM">01:30 PM</option>
+                  <option value="02:30 PM">02:30 PM</option>
+                  <option value="04:30 PM">04:30 PM (Café Hours)</option>
+                  <option value="06:30 PM">06:30 PM</option>
+                  <option value="07:30 PM">07:30 PM</option>
+                  <option value="08:30 PM">08:30 PM</option>
+                  <option value="09:30 PM">09:30 PM</option>
+                </select>
+                <span class="form-error" id="res-time-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="res-requests" class="form-label">Special Requests <span class="form-optional">(Optional)</span></label>
+              <textarea
+                id="res-requests"
+                name="requests"
+                class="form-input form-textarea"
+                rows="3"
+                maxlength="300"
+                placeholder="Window seating, dietary notes, or celebration details..."
+              ></textarea>
+            </div>
+
+            <!-- Live Pre-Submission Reservation Summary -->
+            <div class="booking-summary" id="booking-summary" aria-live="polite">
+              <div class="booking-summary__head">
+                <span class="booking-summary__label">Booking Summary</span>
+                <span class="booking-summary__badge">Demo Preview</span>
+              </div>
+              <dl class="booking-summary__grid">
+                <div>
+                  <dt>Guest</dt>
+                  <dd id="summary-guest">Not entered yet</dd>
+                </div>
+                <div>
+                  <dt>Party Size</dt>
+                  <dd id="summary-party">2 Guests</dd>
+                </div>
+                <div>
+                  <dt>Date</dt>
+                  <dd id="summary-date">Today</dd>
+                </div>
+                <div>
+                  <dt>Seating Time</dt>
+                  <dd id="summary-time">Select a time</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary btn--lg btn--full" id="res-submit-btn">
+                <span class="btn__text">Submit Reservation Request</span>
+                <span class="btn__spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-footnote">Demo mode only — no live reservation is created or transmitted.</p>
+            </div>
+
+            <div class="form-feedback" id="reservation-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- L. Contact Section -->
+    <section class="section section--tinted contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Visit &amp; Connect</span>
+            <h2 class="section-title" id="contact-heading">Come Say <em>Hello.</em></h2>
+          </div>
+          <p class="section-subtitle">
+            All address, phone, and email details below are clearly labelled sample placeholders for this portfolio showcase.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__details reveal">
+            <div class="contact__card">
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="contact-item__title">Location <span class="placeholder-tag">Sample Address</span></h3>
+                  <p class="contact-item__text">
+                    14, Maple Courtyard, Off Sindhu Bhavan Road,<br>
+                    Bodakdev, Ahmedabad, Gujarat 380054, India
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="contact-item__title">Phone <span class="placeholder-tag">Placeholder</span></h3>
+                  <p class="contact-item__text">+91 00000 12345 <span class="text-muted">(Demo contact number)</span></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="contact-item__title">Email <span class="placeholder-tag">Placeholder</span></h3>
+                  <p class="contact-item__text">hello@urbanspoon-demo.example</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="contact-item__title">Opening Hours</h3>
+                  <ul class="hours-list">
+                    <li><span>Monday – Friday</span><strong>11:00 AM – 10:30 PM</strong></li>
+                    <li><span>Saturday – Sunday</span><strong>10:00 AM – 11:00 PM</strong></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="contact-social">
+                <span class="contact-social__label">Follow Our Story (Demo Links)</span>
+                <div class="social-links">
+                  <a href="#contact" class="social-btn" aria-label="Instagram (demo link)" data-demo-social="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                  </a>
+                  <a href="#contact" class="social-btn" aria-label="Facebook (demo link)" data-demo-social="Facebook">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                  </a>
+                  <a href="#contact" class="social-btn" aria-label="X / Twitter (demo link)" data-demo-social="X">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Architectural Map Placeholder (Bodakdev / Sindhu Bhavan Road, Ahmedabad) -->
+          <div class="contact__map reveal">
+            <div class="map-card" role="img" aria-label="Illustrative neighborhood map placeholder showing a sample location near Sindhu Bhavan Road, Bodakdev, Ahmedabad">
+              <svg class="map-card__svg" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="640" height="480" fill="#F4EFE6"/>
+                <!-- Subtle park blocks -->
+                <rect x="44" y="42" width="136" height="96" rx="10" fill="#E6E1D5"/>
+                <rect x="454" y="318" width="142" height="114" rx="10" fill="#E6E1D5"/>
+                <rect x="456" y="54" width="130" height="78" rx="10" fill="#ECE6DA"/>
+                <rect x="52" y="308" width="118" height="122" rx="10" fill="#ECE6DA"/>
+                <!-- Secondary street grid -->
+                <path d="M0 164H640M0 288H640M0 398H640" stroke="#DDD5C7" stroke-width="8"/>
+                <path d="M196 0V480M430 0V480M548 0V480" stroke="#DDD5C7" stroke-width="8"/>
+                <!-- Major road: Sindhu Bhavan Road -->
+                <path d="M-10 226C140 224 270 220 420 224C520 227 590 232 650 236" stroke="#FFFFFF" stroke-width="18"/>
+                <path d="M-10 226C140 224 270 220 420 224C520 227 590 232 650 236" stroke="#D7CEBE" stroke-width="1.5" stroke-dasharray="6 6"/>
+                <!-- Cross avenue: S.G. Highway -->
+                <path d="M312 -10L302 490" stroke="#FFFFFF" stroke-width="16"/>
+                <!-- Road labels -->
+                <text x="64" y="210" fill="#77716B" font-family="DM Sans, sans-serif" font-size="11" letter-spacing="1.6">SINDHU BHAVAN ROAD</text>
+                <text x="322" y="96" fill="#77716B" font-family="DM Sans, sans-serif" font-size="11" letter-spacing="1.4">BODAKDEV</text>
+                <text x="72" y="96" fill="#8C857D" font-family="DM Sans, sans-serif" font-size="10" letter-spacing="1">COURTYARD PARK</text>
+                <text x="480" y="382" fill="#8C857D" font-family="DM Sans, sans-serif" font-size="10" letter-spacing="1">AHMEDABAD</text>
+                <!-- Pin pulse ring -->
+                <circle cx="364" cy="224" r="36" fill="#C65D35" fill-opacity="0.14"/>
+                <circle cx="364" cy="224" r="20" fill="#C65D35" fill-opacity="0.22"/>
+                <!-- Map Marker -->
+                <path d="M364 176C348.5 176 336 188.5 336 204C336 225 364 252 364 252C364 252 392 225 392 204C392 188.5 379.5 176 364 176Z" fill="#C65D35"/>
+                <circle cx="364" cy="204" r="10" fill="#F8F5EF"/>
+              </svg>
+
+              <div class="map-card__badge">
+                <span class="map-card__eyebrow">Sample Map Placeholder</span>
+                <p class="map-card__title">The Urban Spoon &middot; Bodakdev, Ahmedabad</p>
+                <p class="map-card__sub">Replace with an embedded Google Map or Mapbox widget when connecting a real venue.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- M. Newsletter Section -->
+    <section class="section newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container newsletter__inner reveal">
+        <div class="newsletter__copy">
+          <span class="eyebrow eyebrow--light">Journal &amp; Seasonal Notes</span>
+          <h2 class="section-title section-title--light" id="newsletter-heading">
+            A Little Something Delicious in Your <em>Inbox.</em>
+          </h2>
+          <p class="newsletter__desc">
+            Seasonal menu previews, kitchen stories, and weekend specials. (Demo interaction — does not subscribe to a real mailing list.)
+          </p>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="newsletter-form__group">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              class="newsletter-form__input"
+              placeholder="Enter your email address"
+              autocomplete="email"
+              required
+              aria-describedby="newsletter-feedback"
+            >
+            <button type="submit" class="btn btn--primary newsletter-form__btn">Subscribe</button>
+          </div>
+          <p class="newsletter-form__feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- N. Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="brand brand--light">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="16.25" stroke="currentColor" stroke-width="1.25" stroke-opacity="0.55"/>
+                <path d="M18 6.5C14.7 6.5 12.2 9.7 12.2 13.7C12.2 17 14.1 19.6 16.6 20.4V28.2C16.6 29 17.2 29.6 18 29.6C18.8 29.6 19.4 29 19.4 28.2V20.4C21.9 19.6 23.8 17 23.8 13.7C23.8 9.7 21.3 6.5 18 6.5Z" stroke="currentColor" stroke-width="1.5"/>
+                <ellipse cx="18" cy="13.2" rx="2.7" ry="3.8" fill="currentColor" opacity="0.34"/>
+              </svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__wordmark">THE URBAN SPOON</span>
+              <span class="brand__sub">Kitchen &amp; Café</span>
+            </span>
+          </a>
+          <p class="footer__desc">
+            A modern restaurant and café crafted around seasonal ingredients, comforting flavours, and unhurried hospitality.
+          </p>
+          <div class="social-links social-links--dark">
+            <a href="#contact" class="social-btn" aria-label="Instagram (demo link)" data-demo-social="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="Facebook (demo link)" data-demo-social="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="X / Twitter (demo link)" data-demo-social="X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Explore</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#chefs-special">Chef's Special</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Menu</h3>
+          <ul class="footer__links">
+            <li><a href="#menu" data-menu-jump="starters">Starters</a></li>
+            <li><a href="#menu" data-menu-jump="main-course">Main Course</a></li>
+            <li><a href="#menu" data-menu-jump="desserts">Desserts</a></li>
+            <li><a href="#menu" data-menu-jump="drinks">Drinks &amp; Coffee</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Hours &amp; Sample Info</h3>
+          <ul class="footer__info">
+            <li><strong>Mon – Fri:</strong> 11:00 AM – 10:30 PM</li>
+            <li><strong>Sat – Sun:</strong> 10:00 AM – 11:00 PM</li>
+            <li class="footer__spacer">Bodakdev, Ahmedabad, Gujarat (Sample)</li>
+            <li>+91 00000 12345 (Placeholder)</li>
+            <li>hello@urbanspoon-demo.example</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; <span id="current-year"></span> The Urban Spoon. Portfolio demonstration website &mdash; sample restaurant content.
+        </p>
+        <button type="button" class="footer__top-btn" data-back-to-top aria-label="Scroll back to top">
+          <span>Back to Top</span>
+          <svg class="icon icon--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="floating-top" id="floating-top" data-back-to-top aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- Dish Quick-View Modal -->
+  <div class="dish-modal" id="dish-modal" role="dialog" aria-modal="true" aria-labelledby="dish-modal-title" hidden>
+    <div class="dish-modal__backdrop" data-dish-close></div>
+    <div class="dish-modal__dialog">
+      <button type="button" class="dish-modal__close" id="dish-modal-close" aria-label="Close dish details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+
+      <div class="dish-modal__grid">
+        <div class="dish-modal__media">
+          <img src="" alt="" id="dish-modal-image" class="dish-modal__image">
+        </div>
+
+        <div class="dish-modal__content">
+          <div class="dish-modal__meta">
+            <span class="dish-modal__cat-wrap">
+              <span class="veg-mark" title="Vegetarian" aria-hidden="true"></span>
+              <span class="dish-modal__category" id="dish-modal-category"></span>
+            </span>
+            <span class="dish-modal__badge" id="dish-modal-badge" hidden></span>
+          </div>
+
+          <div class="dish-modal__head">
+            <h2 class="dish-modal__title" id="dish-modal-title"></h2>
+            <span class="dish-modal__price" id="dish-modal-price"></span>
+          </div>
+
+          <p class="dish-modal__desc" id="dish-modal-desc"></p>
+
+          <div class="dish-modal__details">
+            <div class="dish-modal__detail-row">
+              <span class="dish-modal__detail-label">Dietary Information</span>
+              <span class="dish-modal__detail-value" id="dish-modal-dietary"></span>
+            </div>
+            <div class="dish-modal__detail-row">
+              <span class="dish-modal__detail-label">Kitchen Notes</span>
+              <span class="dish-modal__detail-value" id="dish-modal-notes"></span>
+            </div>
+          </div>
+
+          <div class="dish-modal__actions">
+            <a href="#reservation" class="btn btn--primary" id="dish-modal-reserve">Reserve a Table</a>
+            <button type="button" class="btn btn--outline-dark" data-dish-close>Back to Menu</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__dialog">
+      <div class="lightbox__topbar">
+        <span class="lightbox__counter" id="lightbox-counter">1 / 6</span>
+        <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close gallery preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <figure class="lightbox__figure">
+          <img src="" alt="" class="lightbox__image" id="lightbox-image">
+          <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+        </figure>
+
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next image">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
